@@ -567,9 +567,9 @@ input,select,textarea{font:inherit}
 .lead-fields{display:grid;gap:14px}
 .field{display:grid;gap:6px}
 .field label{font-weight:500;font-size:.95rem}
-.field input:not([type=checkbox]),.field select{width:100%;min-height:50px;padding:10px 14px;border-radius:var(--radius-s);border:1px solid var(--line-2);background:var(--bg-2);color:var(--ink);transition:border-color var(--t),box-shadow var(--t)}
+.field input:not([type=checkbox]),.field select,.field textarea{width:100%;min-height:50px;padding:10px 14px;border-radius:var(--radius-s);border:1px solid var(--line-2);background:var(--bg-2);color:var(--ink);transition:border-color var(--t),box-shadow var(--t)}
 .field input::placeholder{color:rgba(var(--ink-rgb),.35)}
-.field input:focus,.field select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--accent-rgb),.18)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--accent-rgb),.18)}
 .field input[aria-invalid="true"]{border-color:var(--err)}
 .field select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23C4A46B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m6 9 6 6 6-6'/></svg>");background-repeat:no-repeat;background-position:left 14px center;padding-inline-start:40px}
 .field-err{margin:0;color:var(--err);font-size:.88rem}
@@ -1005,3 +1005,4 @@ span.nb{display:inline;font:inherit;color:inherit;letter-spacing:inherit;line-he
   body::before{display:none}
   a{color:#000}
 }
+.field textarea{resize:vertical;min-height:72px;line-height:1.5}
