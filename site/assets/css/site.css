@@ -629,6 +629,9 @@ input,select,textarea{font:inherit}
 .prose a:hover,.faq-a a:hover,.aud a:hover{text-decoration-color:var(--accent)}
 .prose strong{color:var(--ink)}
 .prose ul li,.prose ol li{margin-bottom:.4em}
+/* תמונות בתוך מאמר (מדריכים) - לפי סדר המסמך של הלקוח */
+.prose .guide-img{display:block;width:100%;height:auto;margin:1.6em 0;border-radius:var(--r,12px)}
+.prose .guide-img--logo{max-width:420px;margin-inline:auto;background:#fff;padding:14px 18px}
 .prose blockquote{margin:1.5em 0;padding:16px 20px;border:1px solid var(--line-accent);background:var(--surface);border-radius:var(--radius-s);color:var(--ink);font-family:var(--font-display);font-size:1.1em}
 .prose blockquote p:last-child{margin:0}
 .prose table{width:100%;border-collapse:collapse;font-size:.95rem;margin:1.2em 0}
