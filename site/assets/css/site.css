@@ -633,7 +633,6 @@ input,select,textarea{font:inherit}
 .prose ul li,.prose ol li{margin-bottom:.4em}
 /* תמונות בתוך מאמר (מדריכים) - לפי סדר המסמך של הלקוח */
 .prose .guide-img{display:block;width:100%;height:auto;margin:1.6em 0;border-radius:var(--r,12px)}
-.prose .guide-img--logo{max-width:420px;margin-inline:auto;background:#fff;padding:14px 18px}
 /* לוגו בסוף מדריך כמו בהאדר: רקע שקוף, "נטע גרופ" בלבן, תגית וצללית בטורקיז (זיו 23/12) */
 .prose .guide-img--brand{width:min(360px,80%);margin:2.4em auto .4em;border-radius:0}
 /* סרטון אנכי בתוך מדריך */
