@@ -613,6 +613,8 @@ input,select,textarea{font:inherit}
 .phead-grid--solo{grid-template-columns:minmax(0,1fr)}
 .phead-grid--solo .phead-intro{max-width:none}
 .phead-grid--solo h1{max-width:none}
+.phead--nobtns .phead-intro{margin-bottom:0} /* בלי כפתורים: הפתיח סוגר את הבלוק, בלי רווח מיותר */
+.hub-kids--first{padding-top:clamp(36px,5vw,56px)} /* כשהכרטיסים באים מיד אחרי הכותרת (עמוד המדריכים) */
 
 /* ---------- עמוד שירות ---------- */
 .svc-grid,.guide-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(32px,5vw,72px);padding-block:clamp(40px,6vw,72px)}
@@ -632,6 +634,12 @@ input,select,textarea{font:inherit}
 /* תמונות בתוך מאמר (מדריכים) - לפי סדר המסמך של הלקוח */
 .prose .guide-img{display:block;width:100%;height:auto;margin:1.6em 0;border-radius:var(--r,12px)}
 .prose .guide-img--logo{max-width:420px;margin-inline:auto;background:#fff;padding:14px 18px}
+/* לוגו בסוף מדריך כמו בהאדר: רקע שקוף, "נטע גרופ" בלבן, תגית וצללית בטורקיז (זיו 23/12) */
+.prose .guide-img--brand{width:min(360px,80%);margin:2.4em auto .4em;border-radius:0}
+/* סרטון אנכי בתוך מדריך */
+.guide-video{margin:2em auto;width:min(360px,100%)}
+.guide-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:var(--radius);background:#000;border:1px solid var(--line-2)}
+.guide-video figcaption{margin-top:10px;text-align:center;color:var(--ink-3);font-size:.9rem}
 .prose blockquote{margin:1.5em 0;padding:16px 20px;border:1px solid var(--line-accent);background:var(--surface);border-radius:var(--radius-s);color:var(--ink);font-family:var(--font-display);font-size:1.1em}
 .prose blockquote p:last-child{margin:0}
 .prose table{width:100%;border-collapse:collapse;font-size:.95rem;margin:1.2em 0}
