@@ -274,6 +274,8 @@ input,select,textarea{font:inherit}
 .scard-more{display:inline-flex;align-items:center;gap:7px;color:var(--accent-light);font-size:.9rem;font-weight:600;margin-top:4px}
 .scard-more .ic{width:.95em;height:.95em;transition:transform var(--t)}
 .scard:hover .scard-more .ic{transform:translateX(-4px)}
+/* עמוד המדריכים: "לקריאה" בצד שמאל של כל כרטיס (זיו 24/12) */
+[data-hub-grid] .scard-more{align-self:flex-end}
 /* עמוד הבית: "על המשרד" מתחת לרצועת התחומים */
 .office{padding-block:clamp(56px,7vw,96px) 0;text-align:center} /* ממורכז (בקשת זיו 10/11) */
 .office-t{margin:0 0 .55em;font-size:clamp(2rem,4vw,3.1rem);line-height:1.15;color:var(--ink)}
