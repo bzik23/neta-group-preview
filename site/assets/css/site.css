@@ -263,6 +263,12 @@ input,select,textarea{font:inherit}
 .scard:hover{border-color:var(--line-accent);background:var(--surface-2);transform:translateY(-3px);color:var(--ink)}
 .scard-ic{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;background:rgba(var(--accent-rgb),.1);color:var(--accent2);border:1px solid var(--line-accent)}
 .scard-ic .ic{width:21px;height:21px}
+/* כרטיס עם תמונה מתוך המדריך (עמוד המדריכים, זיו 24/12) */
+.scard--img{padding-top:0;overflow:hidden}
+.scard-img{display:block;margin:0 -22px 6px;aspect-ratio:5/3;overflow:hidden;background:var(--surface-2);border-bottom:1px solid var(--line)}
+.scard-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.scard--img:hover .scard-img img{transform:scale(1.04)}
+@media (prefers-reduced-motion:reduce){.scard--img:hover .scard-img img{transform:none}}
 .scard-t{font-family:var(--font-display);font-size:1.22rem;font-weight:700;line-height:1.25;margin-top:4px}
 .scard-s{color:var(--ink-2);font-size:1rem;line-height:1.58;flex:1 1 auto}
 .scard-more{display:inline-flex;align-items:center;gap:7px;color:var(--accent-light);font-size:.9rem;font-weight:600;margin-top:4px}
@@ -514,6 +520,8 @@ input,select,textarea{font:inherit}
 .faq-chip[aria-pressed="true"]{background:rgba(var(--accent3-rgb),.14);border-color:var(--accent3);color:var(--ink)}
 .faq-chip[aria-pressed="true"] .faq-chip-n{background:var(--accent3);color:#1a120c;font-weight:700}
 .faq-chip:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+.hub-empty{margin:0;padding:22px 24px;border:1px dashed var(--line-2);border-radius:var(--radius);color:var(--ink-2);text-align:center}
+.hub-empty a{color:var(--accent2)}
 .faq-more{margin:22px auto 0;display:flex}
 .faq-more .ic{width:18px;height:18px}
 /* נייד: כל הסינונים גלויים ברשת של 2 עמודות במקום גלילה אופקית חתוכה (זיו 11/11); "הכל" על כל הרוחב */
@@ -639,6 +647,9 @@ input,select,textarea{font:inherit}
 .guide-video{margin:2em auto;width:min(360px,100%)}
 .guide-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:var(--radius);background:#000;border:1px solid var(--line-2)}
 .guide-video figcaption{margin-top:10px;text-align:center;color:var(--ink-3);font-size:.9rem}
+.prose .guide-fig{margin:1.6em 0}
+.prose .guide-fig .guide-img{margin:0}
+.guide-fig figcaption{margin-top:8px;text-align:center;color:var(--ink-3);font-size:.88rem}
 .prose blockquote{margin:1.5em 0;padding:16px 20px;border:1px solid var(--line-accent);background:var(--surface);border-radius:var(--radius-s);color:var(--ink);font-family:var(--font-display);font-size:1.1em}
 .prose blockquote p:last-child{margin:0}
 .prose table{width:100%;border-collapse:collapse;font-size:.95rem;margin:1.2em 0}

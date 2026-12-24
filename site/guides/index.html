@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/neta-group-preview/site/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/neta-group-preview/site/assets/css/site.css?v=76c21c7c">
+<link rel="stylesheet" href="/neta-group-preview/site/assets/css/site.css?v=44933c20">
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Assistant:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Assistant:wght@400;600;700&display=swap"></noscript>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://netagroup.co.il/#org", "name": "נטע גרופ", "alternateName": "Neta Group", "description": "משרד חקירות פרטיות מורשה ממשרד המשפטים בהובלת נטע, חוקרת פרטית. הצוות כולל חוקרים וחוקרות מנוסים ומקצועיים יוצאי שב\"כ ומשטרה.", "url": "https://netagroup.co.il/", "telephone": "+972506023000", "email": "info@netagroup.co.il", "founder": {"@type": "Person", "name": "נטע", "jobTitle": "חוקרת פרטית ומנהלת המשרד"}, "areaServed": [{"@type": "City", "name": "ירושלים"}, {"@type": "City", "name": "תל אביב"}, {"@type": "City", "name": "בני ברק"}, {"@type": "City", "name": "חיפה"}, {"@type": "City", "name": "אשדוד"}, {"@type": "AdministrativeArea", "name": "גוש דן והמרכז"}], "knowsLanguage": "he", "image": "https://netagroup.co.il/assets/img/og-card.jpg"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "בית", "item": "https://netagroup.co.il/"}, {"@type": "ListItem", "position": 2, "name": "מדריכים", "item": "https://netagroup.co.il/guides/"}]}]}</script></head>
@@ -142,40 +142,51 @@
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">המדריכים</p>
-      <h2 id="hub-kids-h">התחילו מהשאלה שלכם</h2>
+      <h2 id="hub-kids-h">בחרו את הנושא הרצוי</h2>
     </div>
-    <div class="services-grid services-grid--3">
-      <a class="scard reveal" href="/neta-group-preview/site/guides/suspect-partner-cheating-what-to-do/" style="--i:0">
-        <span class="scard-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
-        <span class="scard-t">חושדים בבגידה: מה עושים</span>
+    <div class="faq-chips hub-chips" role="group" aria-label="סינון מדריכים לפי נושא" data-hub-filter>
+      <button type="button" class="faq-chip" data-topic="all" aria-pressed="true">הכל <span class="faq-chip-n">6</span></button>
+      <button type="button" class="faq-chip" data-topic="infidelity" aria-pressed="false">חקירת בגידות <span class="faq-chip-n">3</span></button>
+      <button type="button" class="faq-chip" data-topic="listening" aria-pressed="false">האזנה <span class="faq-chip-n">2</span></button>
+      <button type="button" class="faq-chip" data-topic="locating" aria-pressed="false">איתור <span class="faq-chip-n">1</span></button>
+      <button type="button" class="faq-chip" data-topic="haredi" aria-pressed="false">מגזר חרדי <span class="faq-chip-n">1</span></button>
+      <button type="button" class="faq-chip" data-topic="lawyers" aria-pressed="false"><span class="nb">עו"ד</span> <span class="faq-chip-n">3</span></button>
+    </div>
+    <div class="services-grid services-grid--3" data-hub-grid aria-live="polite">
+      <a class="scard reveal scard--img" href="/neta-group-preview/site/guides/suspect-partner-cheating-what-to-do/" style="--i:0" data-topics="infidelity lawyers">
+<span class="scard-img"><img src="/neta-group-preview/site/assets/img/guides/suspect-partner-cheating/card.webp" alt="" width="720" height="432" loading="lazy" decoding="async"></span>        <span class="scard-t">חושדים בבגידה: מה עושים</span>
         <span class="scard-s">סימנים הם סיבה לשאלה, לא הוכחה. מה לא לעשות, מה כן, ומתי פונים לחוקר פרטי או לעורך דין.</span>
         <span class="scard-more">לקריאה <svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>
       </a>
-      <a class="scard reveal" href="/neta-group-preview/site/guides/private-investigator-cost/" style="--i:1">
-        <span class="scard-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
-        <span class="scard-t">כמה עולה חוקר פרטי</span>
+      <a class="scard reveal scard--img" href="/neta-group-preview/site/guides/private-investigator-cost/" style="--i:1" data-topics="infidelity">
+<span class="scard-img"><img src="/neta-group-preview/site/assets/img/guides/private-investigator-cost/card.webp" alt="" width="720" height="432" loading="lazy" decoding="async"></span>        <span class="scard-t">כמה עולה חוקר פרטי</span>
         <span class="scard-s">מה משפיע על מחיר חקירה פרטית, איך מצמצמים שעות מיותרות, ולמה משרד מורשה לא עובד לפי תוצאה.</span>
         <span class="scard-more">לקריאה <svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>
       </a>
-      <a class="scard reveal" href="/neta-group-preview/site/guides/is-private-investigation-legal/" style="--i:2">
-        <span class="scard-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
-        <span class="scard-t">האם חקירה פרטית חוקית</span>
+      <a class="scard reveal scard--img" href="/neta-group-preview/site/guides/is-private-investigation-legal/" style="--i:2" data-topics="listening lawyers">
+<span class="scard-img"><img src="/neta-group-preview/site/assets/img/guides/is-private-investigation-legal/card.webp" alt="" width="720" height="432" loading="lazy" decoding="async"></span>        <span class="scard-t">האם חקירה פרטית חוקית</span>
         <span class="scard-s">מי נותן רישיון לחוקר פרטי, מה מותר במעקב ובתיעוד, מה אסור בכל מקרה, ואיך בודקים משרד לפני שמתחילים.</span>
         <span class="scard-more">לקריאה <svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>
       </a>
-      <a class="scard reveal" href="/neta-group-preview/site/guides/how-to-choose-private-investigator/" style="--i:3">
-        <span class="scard-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
-        <span class="scard-t">איך בוחרים משרד חקירות</span>
+      <a class="scard reveal scard--img" href="/neta-group-preview/site/guides/how-to-choose-private-investigator/" style="--i:3" data-topics="lawyers">
+<span class="scard-img"><img src="/neta-group-preview/site/assets/img/guides/how-to-choose/card.webp" alt="" width="720" height="432" loading="lazy" decoding="async"></span>        <span class="scard-t">איך בוחרים משרד חקירות</span>
         <span class="scard-s">רישיון, מי מדבר איתכם, הצעה ברורה, תיעוד, יחס לעורך הדין, פרטיות, ומה הם לא מבטיחים. מה לשאול לפני שבוחרים.</span>
         <span class="scard-more">לקריאה <svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>
       </a>
-      <a class="scard reveal" href="/neta-group-preview/site/guides/haredi-infidelity-before-wedding/" style="--i:0">
-        <span class="scard-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
-        <span class="scard-t">בגידות במגזר החרדי</span>
+      <a class="scard reveal scard--img" href="/neta-group-preview/site/guides/haredi-infidelity-before-wedding/" style="--i:0" data-topics="infidelity haredi">
+<span class="scard-img"><img src="/neta-group-preview/site/assets/img/guides/haredi-infidelity/card.webp" alt="" width="720" height="432" loading="lazy" decoding="async"></span>        <span class="scard-t">בגידות במגזר החרדי</span>
         <span class="scard-s">חשד לבגידה בתקופת השידוכים והאירוסין: איך מבררים בדיסקרטיות, בלי לפגוע בשידוך ובשם המשפחה.</span>
         <span class="scard-more">לקריאה <svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>
       </a>
+      <a class="scard reveal scard--img" href="/neta-group-preview/site/guides/how-to-know-if-someone-is-listening/" style="--i:1" data-topics="listening locating">
+<span class="scard-img"><img src="/neta-group-preview/site/assets/img/guides/how-to-know-if-someone-is-listening/card.webp" alt="" width="720" height="432" loading="lazy" decoding="async"></span>        <span class="scard-t">איך לדעת אם מאזינים לי</span>
+        <span class="scard-s">חוששים שמאזינים לכם, מצלמים אתכם או עוקבים אחר מיקומכם? איך מבחינים בין חשד לממצא, מה בודקים לבד ומתי פונים לחוקר פרטי.</span>
+        <span class="scard-more">לקריאה <svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>
+      </a>
     </div>
+    <p class="hub-empty" data-empty="listening" hidden>עוד אין מדריך בנושא האזנה. בינתיים אפשר לקרוא על השירות בעמוד <a href="/neta-group-preview/site/listening-device-detection/">בדיקת האזנה ואיתור מכשירי האזנה</a>.</p>
+    <p class="hub-empty" data-empty="locating" hidden>עוד אין מדריך בנושא איתור. בינתיים אפשר לקרוא על השירות בעמוד <a href="/neta-group-preview/site/locating-services/">שירותי איתור</a>.</p>
+    <p class="hub-empty" data-empty="lawyers" hidden>עוד אין מדריך בנושא <span class="nb">עו"ד</span>. בינתיים אפשר לקרוא על השירות בעמוד <a href="/neta-group-preview/site/lawyers/">חוקר פרטי לעורכי דין</a>.</p>
   </div>
 </section>
 
@@ -304,6 +315,6 @@
   </div>
 </div><a class="qexit" href="https://www.google.com/" data-qexit rel="noreferrer" title="יציאה מהירה מהאתר (או Esc פעמיים)">
   <svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>יציאה<span class="qexit-long"> מהירה</span></span>
-</a><script src="/neta-group-preview/site/assets/js/site.js?v=76c21c7c" defer></script>
+</a><script src="/neta-group-preview/site/assets/js/site.js?v=44933c20" defer></script>
 </body>
 </html>

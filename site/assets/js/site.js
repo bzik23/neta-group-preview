@@ -151,6 +151,23 @@
     if (more) more.addEventListener('click', function () { expanded = true; render(); });
   });
 
+  /* ---------- עמוד המדריכים: סינון כרטיסים לפי נושא ---------- */
+  d.querySelectorAll('[data-hub-filter]').forEach(function (bar) {
+    var sec = bar.parentNode, chips = bar.querySelectorAll('.faq-chip');
+    var cards = sec.querySelectorAll('[data-hub-grid] > .scard'), empties = sec.querySelectorAll('[data-empty]');
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        var cur = c.getAttribute('data-topic'), n = 0;
+        chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+        cards.forEach(function (k) {
+          var show = cur === 'all' || (' ' + (k.getAttribute('data-topics') || '') + ' ').indexOf(' ' + cur + ' ') > -1;
+          k.hidden = !show; if (show) { n++; k.classList.add('in'); }
+        });
+        empties.forEach(function (e) { e.hidden = !(n === 0 && e.getAttribute('data-empty') === cur); });
+      });
+    });
+  });
+
   /* ---------- רישיון משרד המשפטים: תעודה בדיאלוג ---------- */
   var licDlg = d.getElementById('lic-dlg');
   if (licDlg && licDlg.showModal) {
