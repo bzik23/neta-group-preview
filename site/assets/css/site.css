@@ -277,7 +277,8 @@ input,select,textarea{font:inherit}
 /* עמוד המדריכים: "לקריאה" בצד שמאל של כל כרטיס (זיו 24/12) */
 [data-hub-grid] .scard-more{align-self:flex-end}
 /* עמוד המדריכים, דסקטופ: טקסט הפנייה מתחיל בקו של "שיחה דיסקרטית" בטופס (ריפוד .lead 26px + גבול) (זיו 24/12) */
-@media (min-width:901px){body:has([data-hub-grid]) .closing-grid{align-items:start}body:has([data-hub-grid]) .closing-txt{padding-top:27px}}
+@media (min-width:901px){body:has([data-hub-grid]) .closing-grid,.tpl-service .closing-grid{align-items:start}body:has([data-hub-grid]) .closing-txt,.tpl-service .closing-txt{padding-top:27px}}
+/* .tpl-service = אותו יישור בכל עמודי השירות (זיו 24/12) */
 /* עמוד הבית: "על המשרד" מתחת לרצועת התחומים */
 .office{padding-block:clamp(56px,7vw,96px) 0;text-align:center} /* ממורכז (בקשת זיו 10/11) */
 .office-t{margin:0 0 .55em;font-size:clamp(2rem,4vw,3.1rem);line-height:1.15;color:var(--ink)}
