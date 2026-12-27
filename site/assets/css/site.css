@@ -739,6 +739,25 @@ input,select,textarea{font:inherit}
 .toc a:hover{color:var(--ink)}
 .toc a[aria-current="true"]{color:var(--ink);border-inline-start-color:var(--accent2)}
 @media (max-height:760px) and (min-width:1025px){.toc{display:none}} /* מסך נמוך: הכרטיס הדביק לבדו */
+/* "בעמוד הזה" כעמודה דביקה מימין לתוכן (toc_side) */
+.svc-toc{min-width:0}
+@media (min-width:1025px){
+  .svc-grid--toc{grid-template-columns:200px minmax(0,1fr);column-gap:36px}
+  .svc-grid--toc .svc-aside{display:none}
+  .svc-toc .toc{display:block;position:sticky;top:calc(var(--hdr) + 20px);max-height:calc(100vh - var(--hdr) - 96px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent;padding:16px 16px 14px 10px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-2)}
+  .svc-toc .toc a{padding:5px 12px;font-size:.88rem;line-height:1.4}
+  .svc-toc .toc a[aria-current="true"]{font-weight:500}
+}
+@media (min-width:1200px){
+  .svc-grid--toc{grid-template-columns:200px minmax(0,1fr) 270px;column-gap:32px}
+  .svc-grid--toc .svc-aside{display:flex}
+}
+@media (min-width:1700px){ /* מסך רחב: העמודה יושבת בשוליים, והתוכן נשאר בקו הכותרת וברוחב המלא */
+  .svc-grid--toc{width:calc(var(--wrap) + 248px);margin-inline-start:calc((100% - var(--wrap)) / 2 - 248px);grid-template-columns:212px minmax(0,1fr) 340px;column-gap:36px}
+  .svc-grid--toc .svc-aside{margin-inline-start:0}
+}
+@media (max-width:1024px){.svc-grid--toc .svc-aside{order:-2}.svc-toc{order:-1}}
+@media print{.svc-toc{display:none}}
 /* שורת אחריות בסוף עמוד תוכן */
 .byline{display:flex;gap:14px;align-items:flex-start;margin:clamp(32px,4vw,48px) 0 0;padding:18px 0 0;border-top:1px solid var(--line)}
 .byline-ic{color:var(--accent2);flex:0 0 auto;padding-top:3px}

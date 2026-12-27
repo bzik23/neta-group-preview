@@ -196,12 +196,21 @@
       if (h) { heads.push(h); byId[h.id] = a; }
     });
     var setCur = function (id) { tocLinks.forEach(function (a) { a.removeAttribute('aria-current'); }); if (byId[id]) byId[id].setAttribute('aria-current', 'true'); };
+    var tocBox = d.querySelector('.svc-toc .toc'), lastCur = null;
+    var keepInView = function (id) { /* תוכן עניינים שגולל בתוך עצמו (מסך נמוך): הסעיף הנוכחי נשאר גלוי */
+      if (!tocBox || id === lastCur || !byId[id]) return;
+      lastCur = id;
+      if (tocBox.scrollHeight <= tocBox.clientHeight + 1) return;
+      var b = tocBox.getBoundingClientRect(), a = byId[id].getBoundingClientRect();
+      if (a.top < b.top + 40 || a.bottom > b.bottom - 40) tocBox.scrollTop += a.top - b.top - b.height / 2;
+    };
     var tick = false;
     var spy = function () {
       tick = false;
       var cur = null, lim = window.innerHeight * 0.35;
       heads.forEach(function (h) { if (h.getBoundingClientRect().top < lim) cur = h.id; });
-      setCur(cur || (heads[0] && heads[0].id));
+      var now = cur || (heads[0] && heads[0].id);
+      setCur(now); keepInView(now);
     };
     window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(spy); } }, { passive: true });
     spy();
