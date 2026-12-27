@@ -689,6 +689,16 @@ input,select,textarea{font:inherit}
 .cta-band-s{color:var(--ink-2);margin:0 0 18px}
 .phead-intro + .phead-intro{margin-top:-12px}
 .phead-note{font-weight:600;color:var(--accent2);margin:0 0 18px}
+/* כותרת בשורה אחת לכל רוחב הגריד; הטקסט והתיבה מתחילים ומסתיימים באותו קו */
+.phead--wide .eyebrow{position:relative}
+.phead--wide h1{position:relative;max-width:none}
+@media (min-width:1025px){
+  .phead--wide h1{font-size:min(4.1vw,3.25rem);white-space:nowrap;margin-bottom:.75em}
+  .phead--wide .phead-grid{align-items:stretch}
+  .phead--wide .phead-box{display:flex;flex-direction:column;padding:26px 28px}
+  .phead--wide .phead-box ul{flex:1;align-content:space-evenly}
+  .phead--wide .phead-box li{font-size:1.02rem}
+}
 .aud-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .aud{padding:20px 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-s)}
 .aud strong{display:block;font-family:var(--font-display);font-size:1.15rem;margin-bottom:6px}
