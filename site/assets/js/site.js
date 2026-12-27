@@ -208,6 +208,7 @@
     var spy = function () {
       tick = false;
       var cur = null, lim = window.innerHeight * 0.35;
+      if (tocBox) lim = Math.min(lim, 220); /* סעיף קצר במסך גבוה: שלא יודגש הסעיף הבא */
       heads.forEach(function (h) { if (h.getBoundingClientRect().top < lim) cur = h.id; });
       var now = cur || (heads[0] && heads[0].id);
       setCur(now); keepInView(now);
