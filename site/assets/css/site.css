@@ -739,6 +739,8 @@ input,select,textarea{font:inherit}
 .toc a:hover{color:var(--ink)}
 .toc a[aria-current="true"]{color:var(--ink);border-inline-start-color:var(--accent2)}
 @media (max-height:760px) and (min-width:1025px){.toc{display:none}} /* מסך נמוך: הכרטיס הדביק לבדו */
+.rel-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:640px){.rel-cards{grid-template-columns:minmax(0,1fr);gap:12px}.rel-cards .scard{min-height:0}}
 /* "בעמוד הזה" כעמודה דביקה מימין לתוכן (toc_side) */
 .svc-toc{min-width:0}
 @media (min-width:1025px){
@@ -752,9 +754,11 @@ input,select,textarea{font:inherit}
   .svc-grid--toc{grid-template-columns:200px minmax(0,1fr) 270px;column-gap:32px}
   .svc-grid--toc .svc-aside{display:flex}
 }
-@media (min-width:1700px){ /* מסך רחב: העמודה יושבת בשוליים, והתוכן נשאר בקו הכותרת וברוחב המלא */
-  .svc-grid--toc{width:calc(var(--wrap) + 248px);margin-inline-start:calc((100% - var(--wrap)) / 2 - 248px);grid-template-columns:212px minmax(0,1fr) 340px;column-gap:36px}
-  .svc-grid--toc .svc-aside{margin-inline-start:0}
+@media (min-width:1700px){ /* מסך רחב: העמודה בשוליים הימניים, מתחילה בקו הכותרת הראשית ודביקה עד סוף התוכן */
+  .svc-page{position:relative}
+  .svc-page .phead-txt{align-self:start} /* גם כשהתיבה גבוהה מהטקסט, הכותרת בקו העמודה */
+  .svc-grid--toc{grid-template-columns:minmax(0,1fr) 340px;column-gap:36px}
+  .svc-toc{position:absolute;z-index:2;top:135px;bottom:clamp(40px,6vw,72px);width:212px;inset-inline-start:calc(50% - var(--wrap) / 2 - 248px)}
 }
 @media (max-width:1024px){.svc-grid--toc .svc-aside{order:-2}.svc-toc{order:-1}}
 @media print{.svc-toc{display:none}}
