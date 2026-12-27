@@ -684,6 +684,11 @@ input,select,textarea{font:inherit}
 .blk > h2{font-size:clamp(1.5rem,2.4vw,2rem);margin-bottom:.8em}
 .blk--note{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin-top:40px}
 .blk--note > h2{font-size:1.3rem}
+.cta-band{margin-bottom:40px}
+.cta-band-t{font-family:var(--font-display);font-size:1.3rem;font-weight:600;line-height:1.35;color:var(--accent3);margin:0 0 8px}
+.cta-band-s{color:var(--ink-2);margin:0 0 18px}
+.phead-intro + .phead-intro{margin-top:-12px}
+.phead-note{font-weight:600;color:var(--accent2);margin:0 0 18px}
 .aud-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .aud{padding:20px 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-s)}
 .aud strong{display:block;font-family:var(--font-display);font-size:1.15rem;margin-bottom:6px}
