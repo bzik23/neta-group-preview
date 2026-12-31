@@ -811,6 +811,8 @@ input,select,textarea{font:inherit}
   .svc-grid--toc{grid-template-columns:minmax(0,1fr) 340px;column-gap:36px}
   .svc-toc{position:absolute;z-index:2;top:135px;bottom:clamp(40px,6vw,72px);width:212px;inset-inline-start:calc(50% - var(--wrap) / 2 - 248px)}
 }
+@media (min-width:1200px){.svc-grid--toc.svc-grid--noaside{grid-template-columns:200px minmax(0,1fr)}}
+@media (min-width:1700px){.svc-grid--toc.svc-grid--noaside{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:1024px){.svc-grid--toc .svc-aside{order:-2}.svc-toc{order:-1}}
 @media print{.svc-toc{display:none}}
 /* שורת אחריות בסוף עמוד תוכן */
